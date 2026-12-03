@@ -26,3 +26,10 @@ backend/data/
 *.pid
 *.log
 .env
+
+# 老界面（v1）相关
+web/
+run.py
+start.sh
+start_detached.py
+src/server.py
