@@ -1,0 +1,526 @@
+{
+  "time": "2026-08-09 12:05:47",
+  "tag": "上一交易日收盘",
+  "candidates": [
+    {
+      "code": "sz300122",
+      "name": "智飞生物",
+      "price": 13.48,
+      "pct": 5.31,
+      "amplitude": 6.02,
+      "turnover": 2.99,
+      "volume_ratio": 1.82,
+      "float_mv": 190.65,
+      "high": 13.48,
+      "low": 12.71,
+      "amount": 55585.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "收盘近高位(近似)",
+      "industry": "生物制药",
+      "score": 73.07,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 13.17,
+        "ma10": 12.94,
+        "ma20": 12.73
+      },
+      "factors": {
+        "late_strength": 0.6,
+        "pct_fit": 0.426,
+        "amplitude_fit": 0.847,
+        "volume_expand": 0.99,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.568
+      },
+      "reasons": [
+        "收盘近高位(近似)",
+        "涨幅5.31%",
+        "振幅6.02%",
+        "量比1.82",
+        "MA5/10/20多头",
+        "换手2.99%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sz000596",
+      "name": "古井贡酒",
+      "price": 91.69,
+      "pct": 1.71,
+      "amplitude": 4.45,
+      "turnover": 1.96,
+      "volume_ratio": 1.17,
+      "float_mv": 374.65,
+      "high": 91.88,
+      "low": 87.87,
+      "amount": 72006.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "收盘近高位(近似)",
+      "industry": "酿酒行业",
+      "score": 72.81,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 91.35,
+        "ma10": 91.34,
+        "ma20": 89.48
+      },
+      "factors": {
+        "late_strength": 0.6,
+        "pct_fit": 0.766,
+        "amplitude_fit": 0.953,
+        "volume_expand": 0.685,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.361
+      },
+      "reasons": [
+        "收盘近高位(近似)",
+        "涨幅1.71%",
+        "振幅4.45%",
+        "量比1.17",
+        "MA5/10/20多头",
+        "换手1.96%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sh600196",
+      "name": "复星医药",
+      "price": 23.75,
+      "pct": 4.35,
+      "amplitude": 4.92,
+      "turnover": 2.2,
+      "volume_ratio": 2.44,
+      "float_mv": 503.14,
+      "high": 23.76,
+      "low": 22.64,
+      "amount": 108968.0,
+      "ma_bull_desc": "MA多头2/3",
+      "late_desc": "收盘近高位(近似)",
+      "industry": "生物制药",
+      "score": 70.15,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 23.16,
+        "ma10": 23.06,
+        "ma20": 23.28
+      },
+      "factors": {
+        "late_strength": 0.6,
+        "pct_fit": 0.747,
+        "amplitude_fit": 0.999,
+        "volume_expand": 0.68,
+        "ma_bull": 0.817,
+        "turnover_fit": 0.406
+      },
+      "reasons": [
+        "收盘近高位(近似)",
+        "涨幅4.35%",
+        "振幅4.92%",
+        "量比2.44",
+        "MA多头2/3",
+        "换手2.20%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sz300014",
+      "name": "亿纬锂能",
+      "price": 54.94,
+      "pct": 1.5,
+      "amplitude": 3.82,
+      "turnover": 2.13,
+      "volume_ratio": 1.11,
+      "float_mv": 1160.6,
+      "high": 55.18,
+      "low": 53.11,
+      "amount": 244857.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "收盘近高位(近似)",
+      "industry": "电子器件",
+      "score": 69.82,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 54.87,
+        "ma10": 54.52,
+        "ma20": 53.61
+      },
+      "factors": {
+        "late_strength": 0.6,
+        "pct_fit": 0.698,
+        "amplitude_fit": 0.8,
+        "volume_expand": 0.655,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.392
+      },
+      "reasons": [
+        "收盘近高位(近似)",
+        "涨幅1.50%",
+        "振幅3.82%",
+        "量比1.11",
+        "MA5/10/20多头",
+        "换手2.13%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sh603806",
+      "name": "福斯特",
+      "price": 15.61,
+      "pct": 3.79,
+      "amplitude": 5.05,
+      "turnover": 1.69,
+      "volume_ratio": 1.52,
+      "float_mv": 407.23,
+      "high": 15.76,
+      "low": 15.0,
+      "amount": 68024.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "尾盘信号弱",
+      "industry": "塑料制品",
+      "score": 67.1,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 15.21,
+        "ma10": 14.75,
+        "ma20": 14.44
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.905,
+        "amplitude_fit": 1.0,
+        "volume_expand": 0.86,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.313
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅3.79%",
+        "振幅5.05%",
+        "量比1.52",
+        "MA5/10/20多头",
+        "换手1.69%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sh600498",
+      "name": "烽火通信",
+      "price": 39.21,
+      "pct": 3.76,
+      "amplitude": 5.82,
+      "turnover": 8.62,
+      "volume_ratio": 1.37,
+      "float_mv": 498.6,
+      "high": 39.58,
+      "low": 37.38,
+      "amount": 425709.0,
+      "ma_bull_desc": "MA多头2/3",
+      "late_desc": "尾盘信号弱",
+      "industry": "电子信息",
+      "score": 64.94,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 36.25,
+        "ma10": 35.4,
+        "ma20": 38.78
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.912,
+        "amplitude_fit": 0.898,
+        "volume_expand": 0.785,
+        "ma_bull": 0.817,
+        "turnover_fit": 0.651
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅3.76%",
+        "振幅5.82%",
+        "量比1.37",
+        "MA多头2/3",
+        "换手8.62%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sz300763",
+      "name": "锦浪科技",
+      "price": 62.75,
+      "pct": 1.69,
+      "amplitude": 4.25,
+      "turnover": 3.54,
+      "volume_ratio": 1.13,
+      "float_mv": 201.8,
+      "high": 63.2,
+      "low": 60.58,
+      "amount": 70695.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "尾盘信号弱",
+      "industry": "",
+      "score": 64.69,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 62.12,
+        "ma10": 61.57,
+        "ma20": 60.94
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.76,
+        "amplitude_fit": 0.914,
+        "volume_expand": 0.665,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.685
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅1.69%",
+        "振幅4.25%",
+        "量比1.13",
+        "MA5/10/20多头",
+        "换手3.54%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sz002179",
+      "name": "中航光电",
+      "price": 35.46,
+      "pct": 2.28,
+      "amplitude": 4.01,
+      "turnover": 1.69,
+      "volume_ratio": 1.26,
+      "float_mv": 743.39,
+      "high": 35.74,
+      "low": 34.35,
+      "amount": 125152.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "尾盘信号弱",
+      "industry": "电子器件",
+      "score": 63.65,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 34.67,
+        "ma10": 34.14,
+        "ma20": 34.11
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.92,
+        "amplitude_fit": 0.855,
+        "volume_expand": 0.73,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.313
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅2.28%",
+        "振幅4.01%",
+        "量比1.26",
+        "MA5/10/20多头",
+        "换手1.69%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sz002466",
+      "name": "天齐锂业",
+      "price": 47.87,
+      "pct": 1.46,
+      "amplitude": 3.43,
+      "turnover": 3.56,
+      "volume_ratio": 1.2,
+      "float_mv": 706.43,
+      "high": 48.15,
+      "low": 46.53,
+      "amount": 250707.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "尾盘信号弱",
+      "industry": "化工行业",
+      "score": 61.25,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 47.07,
+        "ma10": 46.19,
+        "ma20": 45.94
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.684,
+        "amplitude_fit": 0.674,
+        "volume_expand": 0.7,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.689
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅1.46%",
+        "振幅3.43%",
+        "量比1.20",
+        "MA5/10/20多头",
+        "换手3.56%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sz002049",
+      "name": "紫光国微",
+      "price": 67.22,
+      "pct": 1.08,
+      "amplitude": 2.9,
+      "turnover": 3.28,
+      "volume_ratio": 1.07,
+      "float_mv": 566.75,
+      "high": 67.35,
+      "low": 65.42,
+      "amount": 184447.0,
+      "ma_bull_desc": "MA多头2/3",
+      "late_desc": "收盘近高位(近似)",
+      "industry": "电子器件",
+      "score": 60.06,
+      "signal": "buy",
+      "ma_values": {
+        "ma5": 66.11,
+        "ma10": 65.5,
+        "ma20": 67.22
+      },
+      "factors": {
+        "late_strength": 0.6,
+        "pct_fit": 0.554,
+        "amplitude_fit": 0.494,
+        "volume_expand": 0.635,
+        "ma_bull": 0.667,
+        "turnover_fit": 0.63
+      },
+      "reasons": [
+        "收盘近高位(近似)",
+        "涨幅1.08%",
+        "振幅2.90%",
+        "量比1.07",
+        "MA多头2/3",
+        "换手3.28%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sh600438",
+      "name": "通威股份",
+      "price": 13.08,
+      "pct": 6.26,
+      "amplitude": 6.09,
+      "turnover": 3.38,
+      "volume_ratio": 1.72,
+      "float_mv": 588.86,
+      "high": 13.4,
+      "low": 12.65,
+      "amount": 197942.0,
+      "ma_bull_desc": "MA5/10/20多头",
+      "late_desc": "尾盘信号弱",
+      "industry": "农林牧渔",
+      "score": 59.07,
+      "signal": "watch",
+      "ma_values": {
+        "ma5": 12.77,
+        "ma10": 12.11,
+        "ma20": 11.48
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.183,
+        "amplitude_fit": 0.827,
+        "volume_expand": 0.96,
+        "ma_bull": 1.0,
+        "turnover_fit": 0.651
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅6.26%",
+        "振幅6.09%",
+        "量比1.72",
+        "MA5/10/20多头",
+        "换手3.38%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sh600522",
+      "name": "中天科技",
+      "price": 33.67,
+      "pct": 4.27,
+      "amplitude": 6.35,
+      "turnover": 10.04,
+      "volume_ratio": 1.31,
+      "float_mv": 1149.14,
+      "high": 34.08,
+      "low": 32.03,
+      "amount": 1140302.0,
+      "ma_bull_desc": "MA多头2/3",
+      "late_desc": "尾盘信号弱",
+      "industry": "电子信息",
+      "score": 57.68,
+      "signal": "watch",
+      "ma_values": {
+        "ma5": 31.26,
+        "ma10": 30.45,
+        "ma20": 33.18
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.773,
+        "amplitude_fit": 0.747,
+        "volume_expand": 0.755,
+        "ma_bull": 0.817,
+        "turnover_fit": 0.361
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅4.27%",
+        "振幅6.35%",
+        "量比1.31",
+        "MA多头2/3",
+        "换手10.04%"
+      ],
+      "market_pct": 0.0
+    },
+    {
+      "code": "sh601012",
+      "name": "隆基绿能",
+      "price": 12.93,
+      "pct": 1.49,
+      "amplitude": 3.38,
+      "turnover": 1.95,
+      "volume_ratio": 1.29,
+      "float_mv": 979.84,
+      "high": 13.18,
+      "low": 12.75,
+      "amount": 191124.0,
+      "ma_bull_desc": "MA多头2/3",
+      "late_desc": "尾盘信号弱",
+      "industry": "电子器件",
+      "score": 52.56,
+      "signal": "watch",
+      "ma_values": {
+        "ma5": 13.0,
+        "ma10": 12.91,
+        "ma20": 12.49
+      },
+      "factors": {
+        "late_strength": 0.25,
+        "pct_fit": 0.694,
+        "amplitude_fit": 0.657,
+        "volume_expand": 0.745,
+        "ma_bull": 0.667,
+        "turnover_fit": 0.359
+      },
+      "reasons": [
+        "尾盘信号弱",
+        "涨幅1.49%",
+        "振幅3.38%",
+        "量比1.29",
+        "MA多头2/3",
+        "换手1.95%"
+      ],
+      "market_pct": 0.0
+    }
+  ]
+}
